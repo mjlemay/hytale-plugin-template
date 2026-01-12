@@ -1,0 +1,10 @@
+{
+  "id": "my_plugin",
+  "name": "My Plugin",
+  "version": "1.0.0",
+  "description": "A Hytale plugin template.",
+  "authors": ["Your Name"],
+  "dependencies": [],
+  "main": "build/libs/my-hytale-plugin-1.0.0.jar",
+  "entrypoint": "com.example.plugin.MyPlugin"
+}
